@@ -1,4 +1,4 @@
----
+delete---
 navbar: false
 ---
 
